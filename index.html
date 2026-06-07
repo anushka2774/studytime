@@ -1,0 +1,43 @@
+<DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title> StudBun 🎀 </title>
+
+<link href = "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel = "stylesheet">
+
+<link rel = "stylesheet"
+href = "style.css">
+</head>
+<body>
+
+<div class = "container">
+<h1> <b> Study time🫶🏻</b> </h1>
+<div class = "card" >
+<h2> Your Profile 🌺 </h2>
+
+<input type="text" id="name" placeholder="Enter your name">
+
+<input type="date" id="Birthday">
+
+<button onclick="saveProfile()"> Save Profile</button>
+
+<p id="greetibg"></p>
+</div>
+
+<div class = "card">
+<h2> Study Timer </h2>
+<input type="number" id="minutes" placeholder="study time">
+<button onclick = "setTimer()" Set Timer</button>
+
+<div id = "timer"> 25:00 </div>
+<button onclick="startTimer()">▶️ Start</button>
+<button onclick="pauseTimer()">⏸️ Pause</button>
+<button onclick="stopTimer()">⏹️ Stop</button>
+</div>
+</div>
+
+<script src= "script.js"></script>
+</body>
+</html>
